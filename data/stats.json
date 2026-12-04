@@ -1,13 +1,9 @@
 {
- "stars": 3,
- "contributions": 234,
- "repos": 3,
+ "stars": 2,
+ "contributions": 236,
+ "repos": 2,
  "followers": 0,
  "languages": [
-  [
-   "JavaScript",
-   124789
-  ],
   [
    "Python",
    29720
@@ -19,6 +15,10 @@
   [
    "CSS",
    15514
+  ],
+  [
+   "JavaScript",
+   14148
   ]
  ],
  "days": [
@@ -113,7 +113,7 @@
     "today": false
    },
    {
-    "c": 23,
+    "c": 22,
     "day": 2,
     "today": false
    },
@@ -123,7 +123,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 3,
     "day": 4,
     "today": true
    },
@@ -153,7 +153,7 @@
   },
   {
    "name": "Mr_Wolf_Bot_V2.0",
-   "url": "https://github.com/afh21-21/Mr_Wolf_Bot_V2.0",
+   "url": "https://github.com/The-Flynners/Mr_Wolf_Bot_V2.0",
    "text": "Mr. Wolf Bot v2.0 (Legacy Release) \u2014 Early  second generation WhatsApp MD bot featuring basic commands, media tools, and group utilities.",
    "fork": false,
    "stars": 1,
