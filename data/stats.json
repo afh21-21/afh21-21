@@ -1,13 +1,9 @@
 {
  "stars": 2,
  "contributions": 321,
- "repos": 3,
+ "repos": 2,
  "followers": 0,
  "languages": [
-  [
-   "JavaScript",
-   1141762
-  ],
   [
    "HTML",
    44549
@@ -21,8 +17,8 @@
    14497
   ],
   [
-   "Shell",
-   1366
+   "JavaScript",
+   13801
   ]
  ],
  "days": [
@@ -120,6 +116,17 @@
  ],
  "pins": [
   {
+   "name": "afh21-21",
+   "url": "https://github.com/afh21-21/afh21-21",
+   "text": "About Me & My Enthusiast",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "telling"
+   ]
+  },
+  {
    "name": "afh21-21.github.io",
    "url": "https://github.com/afh21-21/afh21-21.github.io",
    "text": "my LinkTREE website",
@@ -140,17 +147,6 @@
    ]
   },
   {
-   "name": "afh21-21",
-   "url": "https://github.com/afh21-21/afh21-21",
-   "text": "About Me & My Enthusiast",
-   "fork": false,
-   "stars": 1,
-   "language": "Python",
-   "topics": [
-    "telling"
-   ]
-  },
-  {
    "name": "Mr_Wolf_Bot_V2.0",
    "url": "https://github.com/The-Flynners/Mr_Wolf_Bot_V2.0",
    "text": "Mr. Wolf Bot v2.0 (Legacy Release) \u2014 Early  second generation WhatsApp MD bot featuring basic commands, media tools, and group utilities.",
@@ -158,20 +154,6 @@
    "stars": 1,
    "language": "JavaScript",
    "topics": []
-  },
-  {
-   "name": "WolfieMD_v4.1",
-   "url": "https://github.com/afh21-21/WolfieMD_v4.1",
-   "text": "I'm utility for commercial and learning node.js",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": [
-    "baileys",
-    "baileys-bot",
-    "baileys-fork",
-    "baileys-whatsapp"
-   ]
   }
  ],
  "avatar": "2aaf46929ebd"
