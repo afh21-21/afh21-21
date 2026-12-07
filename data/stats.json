@@ -102,7 +102,11 @@
     "day": 6,
     "today": false
    },
-   null,
+   {
+    "c": 0,
+    "day": 7,
+    "today": true
+   },
    null,
    null,
    null,
