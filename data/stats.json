@@ -2,7 +2,7 @@
  "stars": 2,
  "contributions": 362,
  "repos": 3,
- "followers": 0,
+ "followers": 1,
  "languages": [
   [
    "HTML",
@@ -120,9 +120,13 @@
    {
     "c": 1,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
