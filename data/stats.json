@@ -117,7 +117,11 @@
     "day": 16,
     "today": false
    },
-   null,
+   {
+    "c": 0,
+    "day": 17,
+    "today": true
+   },
    null,
    null
   ]
