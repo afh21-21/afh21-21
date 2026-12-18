@@ -1,24 +1,24 @@
 {
  "stars": 2,
- "contributions": 580,
- "repos": 3,
+ "contributions": 587,
+ "repos": 4,
  "followers": 1,
  "languages": [
   [
    "HTML",
-   67242
+   81881
   ],
   [
    "Python",
    29720
   ],
   [
-   "CSS",
-   14497
+   "JavaScript",
+   15867
   ],
   [
-   "JavaScript",
-   13801
+   "CSS",
+   14497
   ]
  ],
  "days": [
@@ -123,7 +123,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 7,
     "day": 18,
     "today": true
    },
