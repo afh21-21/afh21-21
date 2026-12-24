@@ -10,6 +10,8 @@
 
 <a href="https://github.com/The-Flynners/Mr_Wolf_Bot_V2.0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-mr-wolf-bot-v2-0-dark.svg"><img src="assets/project-mr-wolf-bot-v2-0-light.svg" width="49%" alt="Mr_Wolf_Bot_V2.0"></picture></a> <a href="https://github.com/afh21-21/Panel_Glass_Generator_The_Flynner-s"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-panel-glass-generator-the-flynner-s-dark.svg"><img src="assets/project-panel-glass-generator-the-flynner-s-light.svg" width="49%" alt="Panel_Glass_Generator_The_Flynner-s"></picture></a>
 
+<a href="https://github.com/afh21-21/Wolfie-ytdlpkit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-wolfie-ytdlpkit-dark.svg"><img src="assets/project-wolfie-ytdlpkit-light.svg" width="49%" alt="Wolfie-ytdlpkit"></picture></a>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub Activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
