@@ -1,16 +1,16 @@
 {
  "stars": 3,
- "contributions": 817,
+ "contributions": 821,
  "repos": 5,
  "followers": 1,
  "languages": [
   [
    "HTML",
-   89522
+   100361
   ],
   [
    "JavaScript",
-   41896
+   44214
   ],
   [
    "Python",
@@ -122,7 +122,11 @@
     "day": 24,
     "today": false
    },
-   null,
+   {
+    "c": 4,
+    "day": 25,
+    "today": true
+   },
    null
   ]
  ],
@@ -159,20 +163,6 @@
    ]
   },
   {
-   "name": "Mr_Wolf_Bot_V2.0",
-   "url": "https://github.com/The-Flynners/Mr_Wolf_Bot_V2.0",
-   "text": "Mr. Wolf Bot v2.0 (Legacy Release) \u2014 Early  second generation WhatsApp MD bot featuring basic commands, media tools, and group utilities.",
-   "fork": false,
-   "stars": 1,
-   "language": "JavaScript",
-   "topics": [
-    "baileys",
-    "baileys-bot",
-    "baileys-whatsapp",
-    "wolfiemd"
-   ]
-  },
-  {
    "name": "Panel_Glass_Generator_The_Flynner-s",
    "url": "https://github.com/afh21-21/Panel_Glass_Generator_The_Flynner-s",
    "text": "Just Panel Glass Generator",
@@ -197,6 +187,20 @@
     "youtube-downloader",
     "yt-dlp",
     "yt-downloader"
+   ]
+  },
+  {
+   "name": "Mr_Wolf_Bot_V2.0",
+   "url": "https://github.com/wolfie-the-flynners/Mr_Wolf_Bot_V2.0",
+   "text": "Mr. Wolf Bot v2.0 (Legacy Release) \u2014 Early  second generation WhatsApp MD bot featuring basic commands, media tools, and group utilities.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "baileys",
+    "baileys-bot",
+    "baileys-whatsapp",
+    "wolfiemd"
    ]
   }
  ],
