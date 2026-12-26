@@ -1,20 +1,20 @@
 {
- "stars": 3,
- "contributions": 829,
- "repos": 5,
+ "stars": 2,
+ "contributions": 846,
+ "repos": 4,
  "followers": 1,
  "languages": [
   [
    "HTML",
-   100361
-  ],
-  [
-   "JavaScript",
-   44214
+   81564
   ],
   [
    "Python",
    29720
+  ],
+  [
+   "JavaScript",
+   15797
   ],
   [
    "CSS",
@@ -118,7 +118,7 @@
     "today": false
    },
    {
-    "c": 30,
+    "c": 29,
     "day": 24,
     "today": false
    },
@@ -128,7 +128,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 22,
     "day": 26,
     "today": true
    }
@@ -174,24 +174,6 @@
    "stars": 0,
    "language": "HTML",
    "topics": []
-  },
-  {
-   "name": "Wolfie-ytdlpkit",
-   "url": "https://github.com/afh21-21/Wolfie-ytdlpkit",
-   "text": "Zero-bloat yt-dlp wrapper & toolkit for Node.js, Linux CLI, and Windows apps. Built with clean ES modules for seamless WhatsApp bot (Baileys) integration, featuring audio/video downloads, metadata extraction, and auto binary detection. Powered by yt-dlp & FFmpeg.",
-   "fork": false,
-   "stars": 1,
-   "language": "JavaScript",
-   "topics": [
-    "baileys",
-    "cli",
-    "downloader",
-    "ffmpeg",
-    "youtube",
-    "youtube-downloader",
-    "yt-dlp",
-    "yt-downloader"
-   ]
   },
   {
    "name": "Mr_Wolf_Bot_V2.0",

@@ -8,9 +8,7 @@
 
 <a href="https://github.com/afh21-21/afh21-21"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-afh21-21-dark.svg"><img src="assets/project-afh21-21-light.svg" width="49%" alt="afh21-21"></picture></a> <a href="https://github.com/afh21-21/afh21-21.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-afh21-21-github-io-dark.svg"><img src="assets/project-afh21-21-github-io-light.svg" width="49%" alt="afh21-21.github.io"></picture></a>
 
-<a href="https://github.com/afh21-21/Panel_Glass_Generator_The_Flynner-s"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-panel-glass-generator-the-flynner-s-dark.svg"><img src="assets/project-panel-glass-generator-the-flynner-s-light.svg" width="49%" alt="Panel_Glass_Generator_The_Flynner-s"></picture></a> <a href="https://github.com/afh21-21/Wolfie-ytdlpkit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-wolfie-ytdlpkit-dark.svg"><img src="assets/project-wolfie-ytdlpkit-light.svg" width="49%" alt="Wolfie-ytdlpkit"></picture></a>
-
-<a href="https://github.com/wolfie-the-flynners/Mr_Wolf_Bot_V2.0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-mr-wolf-bot-v2-0-dark.svg"><img src="assets/project-mr-wolf-bot-v2-0-light.svg" width="49%" alt="Mr_Wolf_Bot_V2.0"></picture></a>
+<a href="https://github.com/afh21-21/Panel_Glass_Generator_The_Flynner-s"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-panel-glass-generator-the-flynner-s-dark.svg"><img src="assets/project-panel-glass-generator-the-flynner-s-light.svg" width="49%" alt="Panel_Glass_Generator_The_Flynner-s"></picture></a> <a href="https://github.com/wolfie-the-flynners/Mr_Wolf_Bot_V2.0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-mr-wolf-bot-v2-0-dark.svg"><img src="assets/project-mr-wolf-bot-v2-0-light.svg" width="49%" alt="Mr_Wolf_Bot_V2.0"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub Activity"></picture>
 
