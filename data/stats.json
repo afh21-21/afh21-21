@@ -1,20 +1,20 @@
 {
  "stars": 2,
  "contributions": 847,
- "repos": 5,
+ "repos": 4,
  "followers": 1,
  "languages": [
   [
-   "JavaScript",
-   1500293
-  ],
-  [
    "HTML",
-   97177
+   81564
   ],
   [
    "Python",
    29720
+  ],
+  [
+   "JavaScript",
+   15797
   ],
   [
    "CSS",
